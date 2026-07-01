@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Sanad Youth · empower the future</title>
+  <!-- Tailwind via CDN + custom layer for smooth animations -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome 6 for crisp social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* subtle custom animations & gradient background */
+    body {
+      background: linear-gradient(145deg, #f9fafb 0%, #f1f5f9 100%);
+      font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* custom keyframes for modern floating effect */
+    @keyframes softFloat {
+      0% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    @keyframes fadeSlideUp {
+      0% {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes gentlePulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.4);
+      }
+
+      70% {
+        box-shadow: 0 0 0 12px rgba(59, 130, 246, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+      }
+    }
+
+    .animate-float {
+      animation: softFloat 4.5s ease-in-out infinite;
+    }
+
+    .animate-fade-up {
+      animation: fadeSlideUp 0.9s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+    }
+
+    .animate-fade-up-delay {
+      animation: fadeSlideUp 0.9s cubic-bezier(0.23, 1, 0.32, 1) 0.2s forwards;
+      opacity: 0;
+    }
+
+    .animate-fade-up-delay-2 {
+      animation: fadeSlideUp 0.9s cubic-bezier(0.23, 1, 0.32, 1) 0.4s forwards;
+      opacity: 0;
+    }
+
+    .social-pulse:hover {
+      animation: gentlePulse 1.4s infinite;
+    }
+
+    /* glass card refinement */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.08), 0 8px 24px -6px rgba(0, 32, 64, 0.12);
+    }
+
+    /* link hover transition */
+    .social-link {
+      transition: all 0.25s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      width: 48px;
+      height: 48px;
+      background: white;
+      color: #1e293b;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.04);
+    }
+
+    .social-link:hover {
+      transform: translateY(-3px);
+      color: #ffffff;
+    }
+
+    .insta-hover:hover {
+      background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    }
+
+    .fb-hover:hover {
+      background: #1877f2;
+    }
+
+    .web-hover:hover {
+      background: #0f172a;
+    }
+  </style>
+</head>
+
+<body class="p-4 md:p-6 w-full">
+  <!-- main card with glass effect and modern spacing -->
+  <div
+    class="glass-card max-w-2xl w-full mx-auto rounded-3xl p-7 md:p-10 relative overflow-hidden transition-all duration-300">
+
+    <!-- subtle decorative top accent line -->
+    <div
+      class="absolute top-0 left-1/2 transform -translate-x-1/2 w-24 h-1.5 bg-gradient-to-r from-blue-400 to-emerald-400 rounded-b-full opacity-70">
+    </div>
+
+    <!-- content container with flex column alignment -->
+    <div class="flex flex-col items-center text-center relative z-10">
+
+      <!-- Logo / Emblem with floating animation -->
+      <div class="animate-float mb-6 md:mb-7">
+        <div
+          class="w-24 h-24 md:w-28 md:h-28 rounded-full bg-gradient-to-br from-blue-500 to-emerald-400 p-[3px] shadow-lg shadow-blue-200/50">
+          <div class="w-full h-full rounded-full bg-white flex items-center justify-center">
+            <span
+              class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 to-emerald-500 bg-clip-text text-transparent">SY</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main heading with staggered animation -->
+      <h1
+        class="animate-fade-up text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-800 mb-2 leading-tight">
+        Sanad <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-emerald-500">Youth</span>
+      </h1>
+
+      <!-- tagline / mission -->
+      <p class="animate-fade-up-delay text-lg md:text-xl text-slate-600 font-medium max-w-md mx-auto mb-6 md:mb-8">
+        Building bridges for the next generation.<br>Empower · Connect · Rise.
+      </p>
+
+      <!-- subtle divider with icon -->
+      <div class="animate-fade-up-delay flex items-center justify-center w-full mb-8 md:mb-10">
+        <div class="h-px flex-grow bg-gradient-to-r from-transparent via-slate-300 to-transparent"></div>
+        <div class="px-4 text-slate-400">
+          <i class="fas fa-seedling text-xl"></i>
+        </div>
+        <div class="h-px flex-grow bg-gradient-to-r from-transparent via-slate-300 to-transparent"></div>
+      </div>
+
+      <!-- Social media links - exactly Instagram, Facebook, Activities Website -->
+      <div class="animate-fade-up-delay-2 flex flex-wrap items-center justify-center gap-5 md:gap-7 mb-6">
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/sanadyouth" target="_blank" rel="noopener noreferrer"
+          class="social-link insta-hover social-pulse group" aria-label="Instagram">
+          <i class="fab fa-instagram text-2xl group-hover:text-white transition-colors duration-200"></i>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://facebook.com/sanadyouth" target="_blank" rel="noopener noreferrer"
+          class="social-link fb-hover social-pulse group" aria-label="Facebook">
+          <i class="fab fa-facebook-f text-2xl group-hover:text-white transition-colors duration-200"></i>
+        </a>
+
+        <!-- Activities Website (globe / external link icon) -->
+        <a href="https://activities.sanadyouth.org" target="_blank" rel="noopener noreferrer"
+          class="social-link web-hover social-pulse group" aria-label="Activities Website">
+          <i class="fas fa-globe text-2xl group-hover:text-white transition-colors duration-200"></i>
+        </a>
+      </div>
+
+      <!-- additional descriptive text below social icons -->
+      <p class="animate-fade-up-delay-2 text-sm md:text-base text-slate-500 max-w-sm mx-auto mt-4">
+        Follow our journey, join activities, and be part of a movement that uplifts youth.
+      </p>
+
+      <!-- subtle non-profit badge / footer note -->
+      <div class="mt-8 md:mt-10 pt-4 border-t border-slate-200/80 w-full flex justify-center">
+        <span class="text-xs font-medium tracking-widest text-slate-400 uppercase flex items-center gap-2">
+          <i class="far fa-heart text-blue-400"></i> Non-profit organization <i class="far fa-heart text-blue-400"></i>
+        </span>
+      </div>
+
+      <!-- decorative corner glow (no functional purpose, just style) -->
+      <div
+        class="absolute -bottom-10 -right-10 w-32 h-32 bg-blue-100 rounded-full blur-3xl opacity-30 pointer-events-none">
+      </div>
+      <div
+        class="absolute -top-8 -left-8 w-28 h-28 bg-emerald-100 rounded-full blur-3xl opacity-30 pointer-events-none">
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
